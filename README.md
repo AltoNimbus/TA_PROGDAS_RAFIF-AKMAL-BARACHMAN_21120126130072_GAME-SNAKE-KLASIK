@@ -8,7 +8,7 @@ Tugas Akhir Praktikum Pemrograman Dasar 2026
 
 ## Deskripsi
 
-Game Snake klasik berbasis GUI yang dibuat dengan Python dan Tkinter. Pemain mengendalikan ular untuk memakan makanan, mengumpulkan skor, dan menghindari tabrakan dengan dinding maupun badan sendiri.
+Game Snake klasik berbasis GUI yang dibuat dengan Python dan Tkinter. Pemain mengendalikan ular untuk memakan buah, mengumpulkan skor, dan menghindari tabrakan dengan dinding maupun badan sendiri.
 
 ## Fitur
 
